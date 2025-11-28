@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"mcp_docker_lab": {
+			"type": "stdio",
+			"command": "docker",
+			"args": [
+				"mcp",
+				"gateway",
+				"run"
+			]
+		}
+	},
+	"inputs": []
+}
